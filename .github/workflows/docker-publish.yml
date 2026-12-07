@@ -24,7 +24,7 @@ jobs:
       # with sigstore/fulcio when running outside of PRs.
       id-token: write
 
-    uses: rwunderer/renovate/.github/workflows/reusable-docker-publish.yml@56227b7bfb9e29e6d99cb9b8b518e420d250d609 # main
+    uses: rwunderer/renovate/.github/workflows/reusable-docker-publish.yml@688e4e7bacbbe7e81b85d6befa828bfa609ffbdf # main
     with:
       target: external-dns-cloudns-webhook
       docker-file: ./Dockerfile
