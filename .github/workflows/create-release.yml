@@ -11,5 +11,5 @@ jobs:
     permissions:
       contents: write
 
-    uses: rwunderer/renovate/.github/workflows/reusable-create-release.yml@226963facf555ddb31fb11081ce2787711b76078 # main
+    uses: rwunderer/renovate/.github/workflows/reusable-create-release.yml@0bf0f7c252a860ca1520876d5baf9800cfb45e44 # main
     secrets: inherit
